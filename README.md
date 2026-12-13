@@ -66,3 +66,4 @@ Click `Tool > Export`, choose OBJ as the format, and save the file to your chose
 ZBrush is a trademark of Maxon, which acquired Pixologic in 2021. This page is an independent quick-start reference and is not affiliated with or endorsed by Maxon or Pixologic.
 
 <!-- m:16c4b5200e -->
+
